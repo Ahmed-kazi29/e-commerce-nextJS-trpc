@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "Smart gadgets, accessories, and daily tech essentials."
+  },
+  {
+    "id": "cat-2",
+    "name": "Clothing",
+    "slug": "clothing",
+    "description": "Comfortable and modern wear for work, travel, and leisure."
+  },
+  {
+    "id": "cat-3",
+    "name": "Books",
+    "slug": "books",
+    "description": "Popular reads across business, fiction, and personal growth."
+  },
+  {
+    "id": "cat-4",
+    "name": "Home",
+    "slug": "home",
+    "description": "Functional products to improve everyday living spaces."
+  },
+  {
+    "id": "cat-5",
+    "name": "Sports",
+    "slug": "sports",
+    "description": "Training gear, wellness tools, and outdoor activity picks."
+  }
+]

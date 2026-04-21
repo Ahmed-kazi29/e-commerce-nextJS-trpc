@@ -1,0 +1,90 @@
+[
+  {
+    "id": "975de7ed-1cd8-49c2-b94f-4077007811cb",
+    "userId": "1",
+    "items": [
+      {
+        "productId": "0deccf46-b2ad-4f6f-a2f5-981a2c1ab8ea",
+        "name": "TrailFlex Joggers",
+        "image": "https://picsum.photos/seed/0deccf46-b2ad-4f6f-a2f5-981a2c1ab8ea/600/400",
+        "price": 58,
+        "quantity": 1,
+        "stock": 40
+      },
+      {
+        "productId": "0f6f37af-0f09-4a90-85a5-0cb95f5c11a1",
+        "name": "Pulse Wireless Headphones",
+        "image": "https://picsum.photos/seed/0f6f37af-0f09-4a90-85a5-0cb95f5c11a1/600/400",
+        "price": 149.99,
+        "quantity": 2,
+        "stock": 32
+      }
+    ],
+    "address": {
+      "name": "test user",
+      "street": "123 stret",
+      "city": "new",
+      "zip": "909090"
+    },
+    "paymentMethod": "cod",
+    "total": 357.98,
+    "status": "confirmed",
+    "createdAt": "2026-04-21T08:20:35.973Z"
+  },
+  {
+    "id": "6b1b9ee1-9c22-4523-a4db-dbd26e029dd2",
+    "userId": "1",
+    "items": [
+      {
+        "productId": "a4d54d2d-1e47-4a2d-a4ea-0de4da206ec4",
+        "name": "Orbit Smartwatch 2",
+        "image": "https://picsum.photos/seed/a4d54d2d-1e47-4a2d-a4ea-0de4da206ec4/600/400",
+        "price": 229,
+        "quantity": 2,
+        "stock": 18
+      }
+    ],
+    "address": {
+      "name": "new user",
+      "street": "1234",
+      "city": "new york",
+      "zip": "777"
+    },
+    "paymentMethod": "cod",
+    "total": 458,
+    "status": "confirmed",
+    "createdAt": "2026-04-21T15:37:24.008Z"
+  },
+  {
+    "id": "562684cb-d16c-4362-85cb-973b0ce3a4bc",
+    "userId": "1",
+    "items": [
+      {
+        "productId": "a03a5f98-5f5c-4490-9b68-dd93cc58fd4f",
+        "name": "Deep Work Handbook",
+        "image": "https://picsum.photos/seed/a03a5f98-5f5c-4490-9b68-dd93cc58fd4f/600/400",
+        "price": 19.99,
+        "quantity": 1,
+        "stock": 73
+      },
+      {
+        "productId": "068226a1-b79d-4ac9-abd9-c72b1f3fcf0d",
+        "name": "Nimbus Portable Speaker",
+        "image": "https://picsum.photos/seed/068226a1-b79d-4ac9-abd9-c72b1f3fcf0d/600/400",
+        "price": 89.5,
+        "quantity": 1,
+        "stock": 47
+      }
+    ],
+    "address": {
+      "name": "new user",
+      "street": "12345",
+      "city": "jaskdj",
+      "zip": "kjajkajs"
+    },
+    "paymentMethod": "cod",
+    "total": 109.49,
+    "status": "confirmed",
+    "createdAt": "2026-04-21T15:57:17.004Z"
+  }
+]
