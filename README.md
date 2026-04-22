@@ -23,7 +23,7 @@ A production-ready e-commerce platform built with Next.js 16 App Router, TypeScr
 To set up the project, follow these steps:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Ahmed-kazi29/e-commerce-nextJS-trpc.git
 cd e-commerce
 npm install
 ```
