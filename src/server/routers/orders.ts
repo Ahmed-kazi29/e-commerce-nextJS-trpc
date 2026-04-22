@@ -2,15 +2,29 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
 import { TRPCError } from "@trpc/server";
-import { createTRPCRouter, protectedProcedure, publicProcedure } from "@/server/trpc";
-import { createOrderInputSchema, idInputSchema, userIdInputSchema } from "@/lib/schemas/api";
+import {
+  createTRPCRouter,
+  protectedProcedure,
+  publicProcedure,
+} from "@/server/trpc";
+import {
+  createOrderInputSchema,
+  idInputSchema,
+  userIdInputSchema,
+} from "@/lib/schemas/api";
 import type { Order } from "@/types";
 
 const ordersFile = path.join(process.cwd(), "src/server/mock/orders.json");
 
 async function readOrders(): Promise<Order[]> {
-  const raw = await fs.readFile(ordersFile, "utf8");
-  return JSON.parse(raw) as Order[];
+  try {
+    const raw = await fs.readFile(ordersFile, "utf8");
+    if (!raw.trim()) return [];
+    return JSON.parse(raw) as Order[];
+  } catch (error) {
+    console.error("Error reading orders file:", error);
+    return [];
+  }
 }
 
 async function writeOrders(orders: Order[]) {
@@ -52,7 +66,10 @@ export const ordersRouter = createTRPCRouter({
       }
 
       if (order.userId !== ctx.session.user.id) {
-        throw new TRPCError({ code: "UNAUTHORIZED", message: "You do not have permission to view this order" });
+        throw new TRPCError({
+          code: "UNAUTHORIZED",
+          message: "You do not have permission to view this order",
+        });
       }
 
       return order;
